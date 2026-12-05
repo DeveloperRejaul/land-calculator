@@ -1,0 +1,77 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/AnekBangla-Bold.ttf",
+      "sha1": "3714a2b6b3075da02c27e5d88c61f04a13d2ad87"
+    },
+    {
+      "path": "assets/fonts/AnekBangla-Regular.ttf",
+      "sha1": "78138501b57e2813a7bcfa90f3839774ed9daa1b"
+    },
+    {
+      "path": "assets/fonts/BalooDa2-Bold.ttf",
+      "sha1": "698b51b0a29e5b74d93d0664bacccc7149207ef2"
+    },
+    {
+      "path": "assets/fonts/BalooDa2-Regular.ttf",
+      "sha1": "1fa2a8cc7c987bdbe3cf626adefb1e42f602e314"
+    },
+    {
+      "path": "assets/fonts/Creepster-Regular.ttf",
+      "sha1": "7d00ea50354f1d3364e6403054254586fbafc533"
+    },
+    {
+      "path": "assets/fonts/HindSiliguri-Bold.ttf",
+      "sha1": "30564ccaf590dd3243a3818b7f97d019909ddc9a"
+    },
+    {
+      "path": "assets/fonts/HindSiliguri-Regular.ttf",
+      "sha1": "1aa1c0b58701dc320b48eb98940418a644eea59f"
+    },
+    {
+      "path": "assets/fonts/NotoSansBengali-Bold.ttf",
+      "sha1": "0ce45ba3209788ce2624bde3437ffa5b50603db4"
+    },
+    {
+      "path": "assets/fonts/NotoSansBengali-Regular.ttf",
+      "sha1": "6d15244427fb278e93c88d857fbd5af7f9a52d8b"
+    },
+    {
+      "path": "assets/fonts/Poppins-Bold.ttf",
+      "sha1": "875cf0cecd647bcf22e79d633d868c1b1ec98dfa"
+    },
+    {
+      "path": "assets/fonts/Poppins-Regular.ttf",
+      "sha1": "fdd3002e7d814ee47c1c1b8487c72c6bbb3a2d00"
+    },
+    {
+      "path": "assets/fonts/Righteous-Regular.ttf",
+      "sha1": "3129e2b47e224dec082c4169b396b1fa27a95749"
+    },
+    {
+      "path": "assets/fonts/Roboto-Bold.ttf",
+      "sha1": "013f1bbcbbd80991a5f00fca52a90d0d7ab8b81f"
+    },
+    {
+      "path": "assets/fonts/Roboto-Regular.ttf",
+      "sha1": "84d102488738b0ebbc7a5087973effbd54c95bd5"
+    },
+    {
+      "path": "assets/fonts/RubikBubbles-Regular.ttf",
+      "sha1": "c2c19e308f9e108e6ecebe2bd4e875b9cade5c9c"
+    },
+    {
+      "path": "assets/fonts/RubikMicrobe-Regular.ttf",
+      "sha1": "e6e6fc606709bf3d240fe4f45a5182bf07f1b1a0"
+    },
+    {
+      "path": "assets/fonts/RubikMoonrocks-Regular.ttf",
+      "sha1": "35bc17c21db9845c7cd308022336ac239790deaa"
+    },
+    {
+      "path": "assets/fonts/RubikWetPaint-Regular.ttf",
+      "sha1": "3f6b62bc0fed848896337e1975df515fd7a9f79b"
+    }
+  ]
+}
