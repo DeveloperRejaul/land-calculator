@@ -1,32 +1,25 @@
 import React from 'react';
 import type {ComponentType} from 'react';
 import ReactTestRenderer from 'react-test-renderer';
-import type {Lang} from '../src/app/types';
+import type {Lang} from '@src/core/types';
 import {SafeAreaProvider} from 'react-native-safe-area-context';
-import '../src/app/i18n';
-import i18n from '../src/app/i18n';
-import {AppProvider} from '../src/app/AppContext';
-import {SHAPES} from '../src/app/lib/shapes';
-import SplashScreen from '../src/app/screens/SplashScreen';
-import HomeScreen from '../src/app/screens/HomeScreen';
-import ShapeScreen from '../src/app/screens/ShapeScreen';
-import ConverterScreen from '../src/app/screens/ConverterScreen';
-import UnitsScreen from '../src/app/screens/UnitsScreen';
-import SavedScreen from '../src/app/screens/SavedScreen';
-import PriceScreen from '../src/app/screens/PriceScreen';
-import SplitScreen from '../src/app/screens/SplitScreen';
-import MapScreen from '../src/app/screens/MapScreen';
-import ProScreen from '../src/app/screens/ProScreen';
-import SettingsScreen from '../src/app/screens/SettingsScreen';
-import {AboutScreen, PrivacyScreen} from '../src/app/screens/InfoScreens';
-
-// Screens only call a handful of navigation methods; jest.fn() stands in.
-const navigation = () => ({
-  navigate: jest.fn(),
-  goBack: jest.fn(),
-  replace: jest.fn(),
-  getParent: () => ({openDrawer: jest.fn()}),
-});
+import '@src/core/i18n';
+import i18n from '@src/core/i18n';
+import {AppProvider} from '@src/core/store/use-app';
+import {SHAPES} from '@src/core/utils/shapes';
+import SplashScreen from '@src/features/splash/splash-screen';
+import HomeScreen from '@src/features/home/home-screen';
+import ShapeScreen from '@src/features/shape/shape-screen';
+import ConverterScreen from '@src/features/converter/converter-screen';
+import UnitsScreen from '@src/features/units/units-screen';
+import SavedScreen from '@src/features/saved/saved-screen';
+import PriceScreen from '@src/features/price/price-screen';
+import SplitScreen from '@src/features/split/split-screen';
+import MapScreen from '@src/features/map/map-screen';
+import ProScreen from '@src/features/pro/pro-screen';
+import SettingsScreen from '@src/features/settings/settings-screen';
+import AboutScreen from '@src/features/about/about-screen';
+import PrivacyScreen from '@src/features/privacy/privacy-screen';
 
 const mounted: ReactTestRenderer.ReactTestRenderer[] = [];
 afterEach(async () => {
@@ -48,7 +41,7 @@ const render = async (
           insets: {top: 0, left: 0, right: 0, bottom: 0},
         }}>
         <AppProvider>
-          <Screen navigation={navigation()} route={{params: {}, ...route}} />
+          <Screen route={{params: {}, ...route}} />
         </AppProvider>
       </SafeAreaProvider>,
     );

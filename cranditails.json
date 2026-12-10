@@ -1,0 +1,10 @@
+{
+  "android": {
+    "keystore": {
+      "keystorePath": "",
+      "keystorePassword": "landcalcolator2255",
+      "keyAlias": "landcalcolator",
+      "keyPassword": "landcalcolator2255"
+    }
+  }
+}
