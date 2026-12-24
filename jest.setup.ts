@@ -6,4 +6,11 @@ jest.mock('@react-native-async-storage/async-storage', () => ({
     setItem: jest.fn(() => Promise.resolve()),
   },
 }));
+jest.mock('react-native-device-info', () => ({
+  __esModule: true,
+  default: {
+    getVersion: jest.fn(() => '1.0.1'),
+    getBuildNumber: jest.fn(() => '2'),
+  },
+}));
 require('react-native-gesture-handler/jestSetup');

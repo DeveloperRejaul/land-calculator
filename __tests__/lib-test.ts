@@ -1,7 +1,7 @@
-import {SHAPE_BY_ID, computeArea, polygonMetrics} from '../src/app/lib/shapes';
-import {UNIT_BY_ID, convert} from '../src/app/lib/units';
-import {cleanDecimal, fmt, parseNumber} from '../src/app/lib/format';
-import {parseAsk} from '../src/app/lib/ask';
+import {SHAPE_BY_ID, computeArea, polygonMetrics} from '@src/core/utils/shapes';
+import {UNIT_BY_ID, convert} from '@src/core/utils/units';
+import {cleanDecimal, fmt, parseNumber} from '@src/core/utils/format';
+import {parseAsk} from '@src/core/utils/ask';
 
 const area = (id: string, values: Record<string, string>, sides?: number) =>
   computeArea(SHAPE_BY_ID[id], values, sides);
@@ -81,6 +81,16 @@ describe('format', () => {
     expect(parseNumber('১২.৫')).toBe(12.5);
     expect(parseNumber('')).toBeNaN();
     expect(cleanDecimal('1a2.3.4')).toBe('12.34');
+  });
+
+  it('keeps Bengali and Hindi digits typed on a local keyboard', () => {
+    // Regression: these used to be stripped, so the input cleared as you typed.
+    expect(cleanDecimal('১২৩')).toBe('123');
+    expect(cleanDecimal('১২.৫')).toBe('12.5');
+    expect(cleanDecimal('१२३')).toBe('123');
+    expect(cleanDecimal('১২,৫')).toBe('12.5');
+    expect(cleanDecimal('১২।৫')).toBe('12.5');
+    expect(parseNumber(cleanDecimal('১২.৫'))).toBe(12.5);
   });
 });
 
